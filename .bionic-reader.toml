@@ -1,0 +1,17 @@
+# bionic-reader configuration
+# Uncomment and modify values to override defaults
+
+# Ratio of word to bold (0.0 - 1.0)
+# bold_ratio = 0.4
+
+# Default RSVP speed in words per minute
+# wpm = 500
+
+# Enable Ollama integration for enhanced features
+# ollama_enabled = false
+
+# Ollama API endpoint
+# ollama_endpoint = "http://localhost:11434"
+
+# Ollama model to use
+# ollama_model = "mistral"
